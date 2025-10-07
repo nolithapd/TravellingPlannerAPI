@@ -65,6 +65,41 @@ GraphQL Playground (Banana Cake Pop) is available at:
 https://localhost:5001/graphql
 
 ---
+## 📘 Example Queries
+## 🔎 Search Cities
+```text
+query {
+  searchCities(input: "Cape Town") {
+    name
+    country
+    latitude
+    longitude
+  }
+}
+
+```
+## 🌤 Get Weather
+```text
+query {
+  weather(latitude: -33.918861, longitude: 18.4233, timezone: "Africa/Johannesburg") {
+    temperature
+    precipitation
+    windSpeed
+    description
+  }
+}
+
+```
+## 🧭 Plan For City
+```text
+query {
+  planForCity(latitude: -33.918861, longitude: 18.4233, timezone: "Africa/Johannesburg") {
+    activity
+    score
+  }
+}
+```
+---
 ##🧠 How It Works
 
 - The user queries GraphQL using searchCities, weather, or planForCity.
